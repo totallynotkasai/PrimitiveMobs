@@ -1,0 +1,33 @@
+{
+  "parent": "primitivemobs:root",
+  "criteria": {
+    "has_mace": {
+      "conditions": {
+        "items": [
+          {
+            "items": "primitivemobs:goblin_mace"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.primitivemobs.goblin_mace.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "primitivemobs:goblin_mace"
+    },
+    "title": {
+      "translate": "advancements.primitivemobs.goblin_mace.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_mace"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,152 +1,88 @@
 {
-    "entity.brainslime.slimecharge":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:entity/brainslime/slimecharge"
-        ]
-    },
-	    "entity.motherspider.spiderscreech":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:entity/motherspider/spiderscreech"
-        ]
-    },
-    "entity.grovesprite.angry":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:entity/grovesprite/angry1"
-        ]
-    },
-    "entity.grovesprite.death":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:entity/grovesprite/death1",
-            "primitivemobs:entity/grovesprite/death2"
-        ]
-    },
-    "entity.grovesprite.friend":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:entity/grovesprite/friend1",
-            "primitivemobs:entity/grovesprite/friend2"
-        ]
-    },
-    "entity.grovesprite.hurt": {
-        "category": "neutral",
-        "sounds": [
-            "primitivemobs:entity/grovesprite/hurt1",
-            "primitivemobs:entity/grovesprite/hurt2",
-            "primitivemobs:entity/grovesprite/hurt3"
-        ]
-    },
-    "entity.grovesprite.idle":
-    {
-        "category": "neutral",
-        "sounds":
-         [
-            "primitivemobs:entity/grovesprite/idle1",
-            "primitivemobs:entity/grovesprite/idle2",
-            "primitivemobs:entity/grovesprite/idle3"
-		] 
-    },
-    "entity.grovesprite.thanks":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:entity/grovesprite/thanks1",
-            "primitivemobs:entity/grovesprite/thanks2",
-            "primitivemobs:entity/grovesprite/thanks3"
-        ]
-    },
-	    "entity.trollager.attack":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:entity/trollager/attack"
-        ]
-    },
-		"entity.trollager.death":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:entity/trollager/death"
-        ]
-    },
-		"entity.trollager.hit":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:entity/trollager/hit"
-        ]
-    },
-		"entity.trollager.idle":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:entity/trollager/idle"
-        ]
-    },
-			"entity.harpy.idle":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:entity/harpy/idle"
-        ]
-    },
-				"entity.harpy.hurt":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:entity/harpy/hurt"
-        ]
-    },
-	"entity.flamespewer.idle":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:entity/flamespewer/idle"
-        ]
-    },
-	"entity.voideye.idle":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:entity/voideye/idle"
-        ]
-    },
-    "dig.squish":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:block/squish"
-        ]
-    },
-    "step.squish":
-    {
-        "category": "neutral",
-        "sounds":
-        [
-            "primitivemobs:block/squish"
-        ]
-    }
+  "entity.brainslime.slimecharge": {
+    "subtitle": "subtitles.primitivemobs.entity.brainslime.charge",
+    "sounds": ["primitivemobs:entity/brainslime/slimecharge"]
+  },
+  "entity.motherspider.spiderscreech": {
+    "subtitle": "subtitles.primitivemobs.entity.motherspider.screech",
+    "sounds": ["primitivemobs:entity/motherspider/spiderscreech"]
+  },
+  "entity.grovesprite.angry": {
+    "subtitle": "subtitles.primitivemobs.entity.grovesprite.angry",
+    "sounds": ["primitivemobs:entity/grovesprite/angry1"]
+  },
+  "entity.grovesprite.death": {
+    "subtitle": "subtitles.primitivemobs.entity.grovesprite.death",
+    "sounds": [
+      "primitivemobs:entity/grovesprite/death1",
+      "primitivemobs:entity/grovesprite/death2"
+    ]
+  },
+  "entity.grovesprite.friend": {
+    "subtitle": "subtitles.primitivemobs.entity.grovesprite.friend",
+    "sounds": [
+      "primitivemobs:entity/grovesprite/friend1",
+      "primitivemobs:entity/grovesprite/friend2"
+    ]
+  },
+  "entity.grovesprite.hurt": {
+    "subtitle": "subtitles.primitivemobs.entity.grovesprite.hurt",
+    "sounds": [
+      "primitivemobs:entity/grovesprite/hurt1",
+      "primitivemobs:entity/grovesprite/hurt2",
+      "primitivemobs:entity/grovesprite/hurt3"
+    ]
+  },
+  "entity.grovesprite.idle": {
+    "subtitle": "subtitles.primitivemobs.entity.grovesprite.idle",
+    "sounds": [
+      "primitivemobs:entity/grovesprite/idle1",
+      "primitivemobs:entity/grovesprite/idle2",
+      "primitivemobs:entity/grovesprite/idle3"
+    ]
+  },
+  "entity.grovesprite.thanks": {
+    "subtitle": "subtitles.primitivemobs.entity.grovesprite.thanks",
+    "sounds": [
+      "primitivemobs:entity/grovesprite/thanks1",
+      "primitivemobs:entity/grovesprite/thanks2",
+      "primitivemobs:entity/grovesprite/thanks3"
+    ]
+  },
+  "entity.trollager.attack": {
+    "subtitle": "subtitles.primitivemobs.entity.trollager.attack",
+    "sounds": ["primitivemobs:entity/trollager/attack"]
+  },
+  "entity.trollager.death": {
+    "subtitle": "subtitles.primitivemobs.entity.trollager.death",
+    "sounds": ["primitivemobs:entity/trollager/death"]
+  },
+  "entity.trollager.hit": {
+    "subtitle": "subtitles.primitivemobs.entity.trollager.hit",
+    "sounds": ["primitivemobs:entity/trollager/hit"]
+  },
+  "entity.trollager.idle": {
+    "subtitle": "subtitles.primitivemobs.entity.trollager.idle",
+    "sounds": ["primitivemobs:entity/trollager/idle"]
+  },
+  "entity.harpy.idle": {
+    "subtitle": "subtitles.primitivemobs.entity.harpy.idle",
+    "sounds": ["primitivemobs:entity/harpy/idle"]
+  },
+  "entity.harpy.hurt": {
+    "subtitle": "subtitles.primitivemobs.entity.harpy.hurt",
+    "sounds": ["primitivemobs:entity/harpy/hurt"]
+  },
+  "entity.flamespewer.idle": {
+    "subtitle": "subtitles.primitivemobs.entity.flamespewer.idle",
+    "sounds": ["primitivemobs:entity/flamespewer/idle"]
+  },
+  "entity.voideye.idle": {
+    "subtitle": "subtitles.primitivemobs.entity.voideye.idle",
+    "sounds": ["primitivemobs:entity/voideye/idle"]
+  },
+  "block.squish": {
+    "subtitle": "subtitles.primitivemobs.block.squish",
+    "sounds": ["primitivemobs:block/squish"]
+  }
 }

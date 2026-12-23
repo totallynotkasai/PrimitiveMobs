@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_lily_lurker",
+  "category": "monster",
+  "config_key": "lily_lurker",
+  "spawners": [
+    {
+      "type": "primitivemobs:lily_lurker",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 16
+    }
+  ]
+}

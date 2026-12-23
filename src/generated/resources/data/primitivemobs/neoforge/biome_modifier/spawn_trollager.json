@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_overworld_monsters",
+  "category": "monster",
+  "config_key": "trollager",
+  "spawners": [
+    {
+      "type": "primitivemobs:trollager",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 8
+    }
+  ]
+}

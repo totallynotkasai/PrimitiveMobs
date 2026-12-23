@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_overworld_monsters",
+  "category": "monster",
+  "config_key": "mother_spider",
+  "spawners": [
+    {
+      "type": "primitivemobs:mother_spider",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 16
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+Creative Commons Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0)
+
+This repository is an unofficial NeoForge 1.21.1 fork and port of Daveyx0/PrimitiveMobs
+(https://github.com/Daveyx0/PrimitiveMobs), originally created by Daveyx0 together with
+Daveyx0/MultiMob (https://github.com/Daveyx0/MultiMob), both distributed under the
+Creative Commons Attribution-NonCommercial 3.0 Unported license.
+
+Full license text: https://creativecommons.org/licenses/by-nc/3.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by-nc/3.0/
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format
+- Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+- Attribution — You must give appropriate credit, provide a link to the license, and
+  indicate if changes were made. You may do so in any reasonable manner, but not in any
+  way that suggests the licensor endorses you or your use.
+- NonCommercial — You may not use the material for commercial purposes.
+- No additional restrictions — You may not apply legal terms or technological measures
+  that legally restrict others from doing anything the license permits.
+
+Notice of Modifications:
+This fork rewrites the Forge 1.12.2 / Java 8 codebase to target Minecraft 1.21.1 on
+NeoForge (Java 21), absorbs/replaces required MultiMob library utilities directly
+inside the mod (standalone), modernizes asset paths, recipes, loot tables, biome
+spawning, Data Components, networking, rendering models, HUD overlays, and NPC trading
+UI, while keeping original textures, sounds, and mod identity under CC BY-NC 3.0.

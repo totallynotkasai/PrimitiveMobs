@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_overworld_monsters",
+  "category": "monster",
+  "config_key": "festive_creeper",
+  "spawners": [
+    {
+      "type": "primitivemobs:festive_creeper",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 8
+    }
+  ]
+}

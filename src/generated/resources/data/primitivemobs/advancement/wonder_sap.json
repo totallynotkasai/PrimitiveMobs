@@ -1,0 +1,33 @@
+{
+  "parent": "primitivemobs:root",
+  "criteria": {
+    "has_sap": {
+      "conditions": {
+        "items": [
+          {
+            "items": "primitivemobs:wonder_sap"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.primitivemobs.wonder_sap.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "primitivemobs:wonder_sap"
+    },
+    "title": {
+      "translate": "advancements.primitivemobs.wonder_sap.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_sap"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

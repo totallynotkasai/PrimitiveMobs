@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dodo": {
+      "conditions": {
+        "items": [
+          {
+            "items": "primitivemobs:dodo"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "primitivemobs:cooked_dodo"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dodo"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "primitivemobs:cooked_dodo"
+    ]
+  }
+}

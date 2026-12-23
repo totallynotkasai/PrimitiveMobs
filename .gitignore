@@ -1,22 +1,32 @@
-# eclipse
-bin
+# IDE / Editor
+.eclipse/
+bin/
 *.launch
-.settings
-.metadata
+.settings/
+.metadata/
 .classpath
 .project
-
-# idea
-out
+out/
 *.ipr
 *.iws
 *.iml
-.idea
+.idea/
+.vscode/
 
-# gradle
-build
-.gradle
+# Gradle & Build
+build/
+.gradle/
+repo/
 
-# other
-eclipse
-run
+# Minecraft Runs
+run/
+run-data/
+runs/
+eclipse/
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*~

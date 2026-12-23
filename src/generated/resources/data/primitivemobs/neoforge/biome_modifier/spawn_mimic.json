@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_overworld_monsters",
+  "category": "monster",
+  "config_key": "mimic",
+  "spawners": [
+    {
+      "type": "primitivemobs:mimic",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 4
+    }
+  ]
+}

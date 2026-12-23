@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_void_eye",
+  "category": "monster",
+  "config_key": "void_eye",
+  "spawners": [
+    {
+      "type": "primitivemobs:void_eye",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 6
+    }
+  ]
+}

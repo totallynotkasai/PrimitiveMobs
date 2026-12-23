@@ -1,0 +1,34 @@
+{
+  "parent": "primitivemobs:camouflage_dye",
+  "criteria": {
+    "has_armor": {
+      "conditions": {
+        "items": [
+          {
+            "items": "primitivemobs:camouflage_chestplate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.primitivemobs.camouflage_armor.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "primitivemobs:camouflage_chestplate"
+    },
+    "title": {
+      "translate": "advancements.primitivemobs.camouflage_armor.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_armor"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

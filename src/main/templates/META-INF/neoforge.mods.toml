@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/totallynotkasai/PrimitiveMobs/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://github.com/totallynotkasai/PrimitiveMobs"
+credits="Original mod and MultiMob concepts by Daveyx0 (https://github.com/Daveyx0/PrimitiveMobs, CC BY-NC 3.0). Unofficial NeoForge 1.21.1 fork/port by totallynotkasai. Original legacy credits: KodaichiZero (SpiderFamily, KodasCreepers, BrainSlime), Gibea (TravelingMerchant model), TehPhailed (Blazing Juggernaut model), Choonster (1.12 reference)."
+authors="${mod_authors}"
+description='''
+Unofficial standalone NeoForge 1.21.1 port of Daveyx0's Primitive Mobs. Adds familiar, vanilla-style mobs, NPCs, ambush predators, camouflage armor, and exploration encounters adapted for modern Minecraft (Y=-64 caves, biome tags, Data Components, and native MerchantMenu trading).
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

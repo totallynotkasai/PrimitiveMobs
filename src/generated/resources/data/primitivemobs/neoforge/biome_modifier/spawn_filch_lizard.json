@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_filch_lizard",
+  "category": "creature",
+  "config_key": "filch_lizard",
+  "spawners": [
+    {
+      "type": "primitivemobs:filch_lizard",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 6
+    }
+  ]
+}

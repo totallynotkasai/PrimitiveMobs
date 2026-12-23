@@ -1,0 +1,38 @@
+{
+  "parent": "primitivemobs:root",
+  "criteria": {
+    "kill_mimic": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "primitivemobs:mimic"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.primitivemobs.mimic_orb.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "primitivemobs:mimic_orb"
+    },
+    "title": {
+      "translate": "advancements.primitivemobs.mimic_orb.title"
+    }
+  },
+  "requirements": [
+    [
+      "kill_mimic"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

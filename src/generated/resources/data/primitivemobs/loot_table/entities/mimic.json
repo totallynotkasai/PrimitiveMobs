@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chest"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "primitivemobs:mimic_orb"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "primitivemobs:entities/mimic"
+}

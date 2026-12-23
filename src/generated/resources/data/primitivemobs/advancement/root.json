@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "obtain_dye": {
+      "conditions": {
+        "items": [
+          {
+            "items": "primitivemobs:camouflage_dye"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:textures/block/moss_block.png",
+    "description": {
+      "translate": "advancements.primitivemobs.root.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "primitivemobs:camouflage_dye"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.primitivemobs.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_dye"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

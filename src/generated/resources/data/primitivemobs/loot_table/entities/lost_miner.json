@@ -1,0 +1,4 @@
+{
+  "type": "minecraft:entity",
+  "random_sequence": "primitivemobs:entities/lost_miner"
+}

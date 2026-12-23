@@ -1,0 +1,4 @@
+{
+  "type": "minecraft:entity",
+  "random_sequence": "primitivemobs:entities/traveling_merchant"
+}

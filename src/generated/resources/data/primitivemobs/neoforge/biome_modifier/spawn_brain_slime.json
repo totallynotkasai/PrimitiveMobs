@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_brain_slime",
+  "category": "monster",
+  "config_key": "brain_slime",
+  "spawners": [
+    {
+      "type": "primitivemobs:brain_slime",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 20
+    }
+  ]
+}

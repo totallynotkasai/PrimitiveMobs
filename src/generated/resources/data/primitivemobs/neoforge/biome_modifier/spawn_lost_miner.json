@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_overworld_passive",
+  "category": "creature",
+  "config_key": "lost_miner",
+  "spawners": [
+    {
+      "type": "primitivemobs:lost_miner",
+      "maxCount": 1,
+      "minCount": 1,
+      "weight": 2
+    }
+  ]
+}

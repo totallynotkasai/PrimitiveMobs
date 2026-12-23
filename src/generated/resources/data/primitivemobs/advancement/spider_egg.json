@@ -1,0 +1,33 @@
+{
+  "parent": "primitivemobs:root",
+  "criteria": {
+    "has_spider_egg": {
+      "conditions": {
+        "items": [
+          {
+            "items": "primitivemobs:spider_egg"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.primitivemobs.spider_egg.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "primitivemobs:spider_egg"
+    },
+    "title": {
+      "translate": "advancements.primitivemobs.spider_egg.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_spider_egg"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

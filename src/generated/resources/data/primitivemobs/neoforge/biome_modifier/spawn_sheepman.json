@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_sheepman",
+  "category": "creature",
+  "config_key": "sheepman",
+  "spawners": [
+    {
+      "type": "primitivemobs:sheepman",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 10
+    }
+  ]
+}

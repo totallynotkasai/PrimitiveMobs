@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_blazing_juggernaut",
+  "category": "monster",
+  "config_key": "blazing_juggernaut",
+  "spawners": [
+    {
+      "type": "primitivemobs:blazing_juggernaut",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 8
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_flame_spewer",
+  "category": "monster",
+  "config_key": "flame_spewer",
+  "spawners": [
+    {
+      "type": "primitivemobs:flame_spewer",
+      "maxCount": 2,
+      "minCount": 1,
+      "weight": 12
+    }
+  ]
+}

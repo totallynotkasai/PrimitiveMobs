@@ -1,0 +1,14 @@
+// 1.21.1	2026-12-23T18:49:51.4158624	Tags for minecraft:worldgen/biome mod id primitivemobs
+a24545b58f3f91c6c033586e2b2ae12f1e8131b1 data/primitivemobs/tags/worldgen/biome/spawns_blazing_juggernaut.json
+ff13fafcc6c847d2ce8a4262842bf1316dc580ea data/primitivemobs/tags/worldgen/biome/spawns_brain_slime.json
+490705c560974f023f9fca41a8e913323f11d0c0 data/primitivemobs/tags/worldgen/biome/spawns_chameleon.json
+e230510c9f5c1188c61cd1ad728a3d9a6bd3125f data/primitivemobs/tags/worldgen/biome/spawns_dodo.json
+f0a1b5a934a9e3d8d637608dfb8adf669b5b7bcb data/primitivemobs/tags/worldgen/biome/spawns_filch_lizard.json
+a24545b58f3f91c6c033586e2b2ae12f1e8131b1 data/primitivemobs/tags/worldgen/biome/spawns_flame_spewer.json
+6b35771c8d400b0921c04386d79e88b834c282ad data/primitivemobs/tags/worldgen/biome/spawns_grove_sprite.json
+f5d8dbfa1d9c850392701d63776fafb45b4f578f data/primitivemobs/tags/worldgen/biome/spawns_harpy.json
+9e2b7b8df3fb20d96903d0086722adf15e71fb38 data/primitivemobs/tags/worldgen/biome/spawns_lily_lurker.json
+b020f6cdcd2d955793278b2f89a178a1d31e599a data/primitivemobs/tags/worldgen/biome/spawns_overworld_monsters.json
+b020f6cdcd2d955793278b2f89a178a1d31e599a data/primitivemobs/tags/worldgen/biome/spawns_overworld_passive.json
+b9d88eebe73b1ad63bb30d2153848ee9e14f6c0a data/primitivemobs/tags/worldgen/biome/spawns_sheepman.json
+6396dca9a384616b6f918ab6feaf4bae064e0f44 data/primitivemobs/tags/worldgen/biome/spawns_void_eye.json

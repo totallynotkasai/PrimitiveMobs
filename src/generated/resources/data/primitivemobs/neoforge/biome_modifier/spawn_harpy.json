@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_harpy",
+  "category": "monster",
+  "config_key": "harpy",
+  "spawners": [
+    {
+      "type": "primitivemobs:harpy",
+      "maxCount": 3,
+      "minCount": 1,
+      "weight": 14
+    }
+  ]
+}

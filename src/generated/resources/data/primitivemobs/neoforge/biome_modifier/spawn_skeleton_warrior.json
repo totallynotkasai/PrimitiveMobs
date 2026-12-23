@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_overworld_monsters",
+  "category": "monster",
+  "config_key": "skeleton_warrior",
+  "spawners": [
+    {
+      "type": "primitivemobs:skeleton_warrior",
+      "maxCount": 3,
+      "minCount": 1,
+      "weight": 35
+    }
+  ]
+}

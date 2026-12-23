@@ -1,0 +1,33 @@
+{
+  "parent": "primitivemobs:root",
+  "criteria": {
+    "has_dye": {
+      "conditions": {
+        "items": [
+          {
+            "items": "primitivemobs:camouflage_dye"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.primitivemobs.camouflage_dye.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "primitivemobs:camouflage_dye"
+    },
+    "title": {
+      "translate": "advancements.primitivemobs.camouflage_dye.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_dye"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

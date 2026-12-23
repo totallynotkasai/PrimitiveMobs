@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_overworld_monsters",
+  "category": "monster",
+  "config_key": "goblin",
+  "spawners": [
+    {
+      "type": "primitivemobs:goblin",
+      "maxCount": 3,
+      "minCount": 1,
+      "weight": 18
+    }
+  ]
+}

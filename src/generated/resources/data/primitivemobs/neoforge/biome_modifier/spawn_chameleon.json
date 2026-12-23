@@ -1,0 +1,14 @@
+{
+  "type": "primitivemobs:configurable_add_spawns",
+  "biomes": "#primitivemobs:spawns_chameleon",
+  "category": "creature",
+  "config_key": "chameleon",
+  "spawners": [
+    {
+      "type": "primitivemobs:chameleon",
+      "maxCount": 3,
+      "minCount": 1,
+      "weight": 12
+    }
+  ]
+}
